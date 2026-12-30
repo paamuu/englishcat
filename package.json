@@ -1,0 +1,13 @@
+{
+  "name": "englishcat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-timeout=30000 test.mjs ui.test.mjs",
+    "test:push": "node --test --test-timeout=30000 test.mjs ui.test.mjs"
+  }
+}

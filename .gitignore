@@ -1,0 +1,14 @@
+.catbox/
+.local/
+node_modules/
+*.log
+.env*
+progress*.json
+*.sqlite*
+*.db
+*.wav
+*.webm
+*.mp3
+*.key
+*.pem
+.DS_Store

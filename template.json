@@ -1,0 +1,40 @@
+{
+  "name": "英语夜校",
+  "description": "面向 IT 外企的听说读写、面试模拟和阶段验收",
+  "welcome": "每晚 70 分钟，每周五课。打开「学习室」，从自我介绍摸底开始。也可以直接说「带我练今晚的面试」。",
+  "en": {
+    "name": "EnglishCat",
+    "description": "IT interviews, workplace English and practical assessments",
+    "welcome": "Five evenings a week, 70 minutes each. Open Study Room to start with a short introduction.",
+    "tabs": {
+      "study": {
+        "name": "Study Room",
+        "description": "Tonight’s lesson, the 16-week plan and assessments"
+      }
+    }
+  },
+  "icon": "icon.svg",
+  "iconMotion": "tilt",
+  "tabs": [
+    {
+      "id": "study",
+      "name": "学习室",
+      "description": "今晚的练习、16 周计划、完成度与阶段验收",
+      "url": "http://127.0.0.1:4686/?dir={dir}",
+      "keep": true
+    }
+  ],
+  "services": [
+    {
+      "name": "EnglishCat",
+      "command": "node \"{template}/server.mjs\"",
+      "cwd": "{template}",
+      "port": 4686,
+      "idle": 15
+    }
+  ],
+  "test": {
+    "cwd": "{template}",
+    "command": "node --test --test-reporter=spec --test-timeout=30000 test.mjs ui.test.mjs"
+  }
+}
